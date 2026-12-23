@@ -1,17 +1,38 @@
 #include <bits/stdc++.h>
 using namespace std;
 
-int main() 
+// int main()
+// {
+//     int n;
+//     cin>>n;
+//     for(int i=1; i<=n; i++)
+//     {
+//         for(int j=i; j<2*i; j++)
+//         {
+//             cout<<(j%2);
+//         }
+//         cout<<endl;
+//     }
+//     return 0;
+// }
+
+int main()
 {
     int n;
-    cin>>n;
-    for(int i=1; i<=n; i++)
+    cin >> n;
+    int start = 1;
+    for (int i = 0; i < n; i++)
     {
-        for(int j=i; j<2*i; j++)
+        if (i % 2 == 0)
+            start = 1;
+        else
+            start = 0;
+        for (int j = 0; j <=i; j++)
         {
-            cout<<(j%2);
+            cout << start;
+            start = 1 - start;
         }
-        cout<<endl;
+        cout << endl;
     }
     return 0;
 }
